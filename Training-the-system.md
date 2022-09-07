@@ -58,7 +58,9 @@ The parameters for configurating the network are:
 * **use_batchnorm** weather to use batch normalization or not
 * **batch_momentum** for setting the momentum of the batch normalization.
 
-The final architecture will have $f_min$
+The final architecture will have $N_b$ blocks:
+
+$N_b = \left \lfloor log_2 \frac{n_{in}}{n_{out}} \right \rfloor$
 
 
 The parameters for the training routine are:
