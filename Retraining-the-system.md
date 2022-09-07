@@ -40,6 +40,7 @@ To train the system, it is required to a JSON configuration file such this one:
   "loss": "l1",
   "val": "r2"
 }
+```
 
 The parameters are:
 * **train_csv** / **val_csv** / **test_csv** respectively the train, validation and test CSV files of LUCAS dataset.
