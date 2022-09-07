@@ -16,5 +16,5 @@ The folder _models/SV_ contains the models needed to perform single variable pre
 python Experiment.py --test --checkpoint models/SV/<VARIABLE_MODEL>.ckpt --test_csv <PATH_TO_CSV>
 ```
 
-Please replace _<VARIABLE_MODEL>_ with the name of the variable you wish to estimate. The available variables are _CaCO3_, _clay_, _K_, _OC_, _pH.in.CaCl2_, _sand_, _CEC_, _coarse_, _N_, _P-, _pH.in.H2O_ and _silt_.
+Please replace _<VARIABLE_MODEL>_ with the name of the variable you wish to estimate. The available variables are _CaCO3_, _clay_, _K_, _OC_, _pH.in.CaCl2_, _sand_, _CEC_, _coarse_, _N_, _P_, _pH.in.H2O_ and _silt_.
 
