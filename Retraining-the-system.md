@@ -46,7 +46,6 @@ The parameters are:
 * **train_csv** / **val_csv** / **test_csv** respectively the train, validation and test CSV files of LUCAS dataset.
 * **fmin** / **fmax** respectively the minimum and the maximum band used in the experiment. If not specified, use all
 * **src_prefix** the prefix used in the columns of the bands, e.g. if the cols of the bands are spc.400, spc.400.5, specify 'spc.'
-```
 
 
 ## Launch the training
