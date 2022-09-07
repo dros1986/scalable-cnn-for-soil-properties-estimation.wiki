@@ -18,3 +18,5 @@ python Experiment.py --test --checkpoint models/SV/<VARIABLE_MODEL>.ckpt --test_
 
 Please replace _<VARIABLE_MODEL>_ with the name of the variable you wish to estimate. The available variables are _CaCO3_, _clay_, _K_, _OC_, _pH.in.CaCl2_, _sand_, _CEC_, _coarse_, _N_, _P_, _pH.in.H2O_ and _silt_.
 
+## Dense predictions (map generation)
+To obtain dense predictions, it is required to specify the map for which you want to interpolate the values.
