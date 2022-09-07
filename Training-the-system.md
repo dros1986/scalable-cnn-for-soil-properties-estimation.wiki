@@ -58,7 +58,7 @@ The parameters for configurating the network are:
 * **use_batchnorm** weather to use batch normalization or not
 * **batch_momentum** for setting the momentum of the batch normalization.
 
-The final architecture will have $N_b$ blocks:
+The final architecture will have $N_b$ convolutive blocks:
 
 $N_b = \left \lfloor log_2 \frac{insz}{minsz} \right \rfloor$
 
