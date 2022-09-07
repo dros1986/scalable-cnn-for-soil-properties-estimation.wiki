@@ -1,12 +1,14 @@
-Welcome to the scalable-cnn-for-soil-properties-estimation wiki!
+This is the wiki of the repository for soil variable estimation.
 
-### Downloading data
-Please [refer to this page](https://github.com/dros1986/scalable-cnn-for-soil-properties-estimation/wiki/LUCAS-Dataset) for downloading the dataset
+It is possible to use pre-trained models or train the system from scratch.
 
-### Predicting soil variables
-To perform predictions with pre-trained models, please [refer to this page](https://localhost)
+* For downloading the LUCAS dataset, please [refer to this wiki page](https://github.com/dros1986/scalable-cnn-for-soil-properties-estimation/wiki/LUCAS-Dataset)
 
-### Training the system
-It is possible to train the system from scratch. To do so, please [refer to this page](https://localhost)
+* For predicting soil variables using pre-trained models, please [refer to this wiki page](https://localhost).
+
+* For training the system from scratch, please [refer to this wiki page](https://localhost).
+
+
+Through the use of this repository it is possible to perform dense estimations like this ones:
 
 ![Prediction maps](https://github.com/dros1986/scalable-cnn-for-soil-properties-estimation/blob/paper/res/maps.png?raw=true "Prediction maps")
