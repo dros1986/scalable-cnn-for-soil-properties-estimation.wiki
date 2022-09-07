@@ -1,1 +1,0 @@
-To obtain dense predictions, it is required to specify the map for which you want to interpolate the values.
