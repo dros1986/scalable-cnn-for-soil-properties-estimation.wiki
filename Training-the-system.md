@@ -58,6 +58,8 @@ The parameters for configurating the network are:
 * **use_batchnorm** weather to use batch normalization or not
 * **batch_momentum** for setting the momentum of the batch normalization.
 
+The final architecture will have $f_min$
+
 
 The parameters for the training routine are:
 * **batch_size** for setting the size of the batch
@@ -65,6 +67,7 @@ The parameters for the training routine are:
 * **weight_decay** for ADAM's weight decay
 * **loss** the loss used during training. It can be l1 or l2, which correspond respectively to MAE and MSE without square root
 * **val** the metric used for chosing the best model.
+
 
 ## Launch the training
 Once the JSON file has been set, it is possible to start the training with the command:
