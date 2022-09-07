@@ -60,7 +60,7 @@ The parameters for configurating the network are:
 
 The final architecture will have $N_b$ blocks:
 
-$N_b = \left \lfloor log_2 \frac{n_{in}}{n_{out}} \right \rfloor$
+$N_b = \left \lfloor log_2 \frac{insz}{minsz} \right \rfloor$
 
 
 The parameters for the training routine are:
