@@ -25,7 +25,6 @@ To train the system, it is required to a JSON configuration file such this one:
     "K",
     "CEC"
   ],
-  "num_workers": 8,
   "insz": 512,
   "minsz": 4,
   "powf": 4,
@@ -46,6 +45,12 @@ The parameters are:
 * **train_csv** / **val_csv** / **test_csv** respectively the train, validation and test CSV files of LUCAS dataset.
 * **fmin** / **fmax** respectively the minimum and the maximum band used in the experiment. If not specified, use all
 * **src_prefix** the prefix used in the columns of the bands, e.g. if the cols of the bands are spc.400, spc.400.5, specify 'spc.'
+* **tgt_vars** a list containing the soil variables that you want to estimate
+* **insz** the wanted length of the input spectrum. If none, it will use the original dimension. If specified, the signal will be interpolated to match that dimension.
+* **minsz** the network will be set so that the feature maps are reduced through convolutive layers until that dimension. Then fully connected layer will perform the prediction.
+* **powf** the power of 2 indicating the number of filters in the first convolutive layer. The following layers will double the number.
+* **max_powf** used to set a limit at the number of filters used in convolutive layers. 2^maxpowf is the maximum number of filters.
+* **nbsr** stands for 'number of blocks at same resolution'. Indicates if, for each size, add convolutive blocks that do not change the size. If 0, only downsampling convolutive layers will be used.
 
 
 ## Launch the training
