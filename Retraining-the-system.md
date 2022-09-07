@@ -5,9 +5,9 @@ To train the system, it is required to a JSON configuration file such this one:
 
 ```json
 {
-  "train_csv": "/home/flavio/datasets/LucasLibrary/prisma/lucas_dataset_train.csv",
-  "val_csv": "/home/flavio/datasets/LucasLibrary/prisma/lucas_dataset_val.csv",
-  "test_csv": "/home/flavio/datasets/LucasLibrary/prisma/lucas_dataset_test.csv",
+  "train_csv": "/datasets/LucasLibrary/lucas_dataset_train.csv",
+  "val_csv": "/datasets/LucasLibrary/lucas_dataset_val.csv",
+  "test_csv": "/datasets/LucasLibrary/lucas_dataset_test.csv",
   "fmin": 400,
   "fmax": 2500,
   "src_prefix": "spc.",
