@@ -37,4 +37,11 @@ Two files will be generated in the folder *output*:
 
 To obtain a PNG file:
 1. import the geotiff image in QGIS Desktop
-2. 
+2. double click on the layer > Symbology
+3. set view type on singleband pseudocolor
+4. set Mode on Quantile and specify 100 classes
+5. apply the changes and click on the OK button
+6. in the menu, project -> import / export -> export map as image
+7. set resolution to 200 dpi and save.
+
+You will obtain a map such as this one:
