@@ -46,6 +46,6 @@ To obtain a PNG file:
 
 You will obtain a map such as this one:
 
-<img src="https://raw.githubusercontent.com/dros1986/scalable-cnn-for-soil-properties-estimation/paper/res/pH.in.H2O.png" width="200" />
-
-![pH.in.H2O](https://raw.githubusercontent.com/dros1986/scalable-cnn-for-soil-properties-estimation/paper/res/pH.in.H2O.png)
+<center>
+<img src="https://raw.githubusercontent.com/dros1986/scalable-cnn-for-soil-properties-estimation/paper/res/pH.in.H2O.png" width="400" />
+</center>
