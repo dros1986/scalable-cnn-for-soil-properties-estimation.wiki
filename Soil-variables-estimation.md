@@ -45,3 +45,5 @@ To obtain a PNG file:
 7. set resolution to 200 dpi and save.
 
 You will obtain a map such as this one:
+
+![https://raw.githubusercontent.com/dros1986/scalable-cnn-for-soil-properties-estimation/paper/res/pH.in.H2O.png](pH.in.H2O)
