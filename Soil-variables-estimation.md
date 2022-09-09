@@ -32,8 +32,8 @@ python Experiment.py --checkpoint ./models/SV/<VAR_NAME>.ckpt --map ./map/NUTS_R
 Replace *<VAR_NAME>* with the variable for which you want to create the map (e.g. *pH.in.H2O*).
 
 Two files will be generated in the folder *output*:
-1. the geotiff file containing the map with the dense predictions
-2. the csv file containing the predictions for each data point
+- the geotiff file containing the map with the dense predictions
+- the csv file containing the predictions for each data point
 
 To obtain a PNG file:
 1. import the geotiff image in QGIS Desktop
