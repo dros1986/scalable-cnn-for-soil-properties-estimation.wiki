@@ -20,3 +20,5 @@ Please replace _<VARIABLE_MODEL>_ with the name of the variable you wish to esti
 
 ## Dense predictions (map generation)
 To obtain dense predictions, it is required to specify the map for which you want to interpolate the values.
+
+For the paper, we used the file __NUTS_RG_01M_2021_4326.shp__ obtained (from this page)[https://ec.europa.eu/eurostat/web/gisco/geodata/reference-data/administrative-units-statistical-units/nuts]
